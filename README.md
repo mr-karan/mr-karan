@@ -1,39 +1,42 @@
 ### Hey, I'm Karan Sharma
 
-Software Engineer at [Zerodha](https://zerodha.com), focused on infrastructure, observability, and distributed systems. I build reliable systems and write about what I learn at [mrkaran.dev](https://mrkaran.dev).
+I work on backend, infrastructure and observability at [Zerodha](https://zerodha.com). Lately I've been building a lot of tooling for working with LLM agents. I write about it at [mrkaran.dev](https://mrkaran.dev).
 
 Based in Bangalore. You'll find me as `@mrkaran` around the internet.
 
-### What I Work With
+### What I'm building
 
-**Languages:** Go, Python  
-**Infrastructure:** Kubernetes, Nomad, Docker, Terraform  
-**Observability:** Prometheus, Grafana, ClickHouse, Vector  
-**Networking:** DNS, WireGuard, load balancing
+**Observability and ops**
+- **[logchef](https://github.com/mr-karan/logchef)**: Self-hosted log analytics for ClickHouse, VictoriaLogs and Grafana Loki. LogchefQL search, dashboards, alerts and an MCP server in one binary. [logchef.app](https://logchef.app)
+- **[doggo](https://github.com/mr-karan/doggo)**: Command-line DNS client for humans. DoH, DoT, DoQ and DNSCrypt.
+- **[writ](https://github.com/mr-karan/writ)**: Plan, approve and apply OpenTofu on your own server, with drift detection, policy and an audit log.
+- **[calert](https://github.com/mr-karan/calert)**: Alertmanager notifications to Google Chat.
 
-### Projects I Maintain
-- **[doggo](https://github.com/mr-karan/doggo)** — Command-line DNS client for humans. Supports DoH, DoT, and more.
-- **[logchef](https://github.com/mr-karan/logchef)** — Lightweight log analytics interface for ClickHouse.
-- **[calert](https://github.com/mr-karan/calert)** — Send Prometheus Alertmanager notifications to Google Chat.
-- **[arbok](https://github.com/mr-karan/arbok)** — Secure HTTP tunnels to localhost using WireGuard.
-- **[nomad-vector-logger](https://github.com/mr-karan/nomad-vector-logger)** — Collect Nomad application logs with Vector, enriched with metadata.
-- **[nomctx](https://github.com/mr-karan/nomctx)** — Fast cluster and namespace switching for Nomad (like kubectx).
-- **[gullak](https://github.com/mr-karan/gullak)** — Expense tracker with natural language input, powered by LLMs.
-- **[awesome-investing](https://github.com/mr-karan/awesome-investing)** — Curated list of investment and finance resources.
+**Agents and LLM tooling**
+- **[hodor](https://github.com/mr-karan/hodor)**: Agentic code reviewer for GitHub PRs and GitLab MRs.
+- **[pi-sre-mode](https://github.com/mr-karan/pi-sre-mode)**: LLM-assisted incident investigation workflow. ([writeup](https://mrkaran.dev/posts/pi-sre-mode/))
 
-### Writing
+**Self-hosted tools**
+- **[filemonk](https://github.com/mr-karan/filemonk)**: File sharing for teams. One Go binary, PostgreSQL, and S3 or local storage.
+- **[lil](https://github.com/mr-karan/lil)**: URL shortener with analytics and an admin UI.
+- **[toru](https://github.com/mr-karan/toru)**: Caching Go module proxy.
 
-Some posts I'm proud of:
-- [Understanding Networking in Nomad](https://mrkaran.dev/posts/nomad-networking-explained/)
-- [Using ClickHouse Keeper for Replication](https://mrkaran.dev/posts/clickhouse-replication/)
-- [Running Nomad for home server](https://mrkaran.dev/posts/home-server-nomad/)
-- [DNS Lookups in Kubernetes](https://mrkaran.dev/posts/ndots-kubernetes/)
+### Recent writing
 
-### Outside of Code
+<!-- BLOG-POST-LIST:START -->
+- [Explicit Account Routing in OpenCode with CLIProxyAPI](https://mrkaran.dev/posts/opencode-cliproxy-account-routing/)
+- [Jailbreaking a Kindle to Read My Bookmarks](https://mrkaran.dev/posts/karakeep-kindle/)
+- [Building an LLM-Assisted Incident Investigation Tool](https://mrkaran.dev/posts/pi-sre-mode/)
+- [A Web Terminal for My Homelab with ttyd + tmux](https://mrkaran.dev/posts/web-terminal-homelab/)
+- [Setting Up LiteLLM with AWS Bedrock](https://mrkaran.dev/posts/litellm-bedrock-setup/)
+<!-- BLOG-POST-LIST:END -->
 
-Badminton, road trips, and experiments in the kitchen. I also maintain a [Spotify playlist](https://open.spotify.com/playlist/5dvbrw93FgUhsZdbnpF3JM) of indie music I like.
+More at [mrkaran.dev/posts](https://mrkaran.dev/posts/).
 
-### Get in Touch
-- Twitter: [@mrkaran_](https://twitter.com/mrkaran_)
-- Mastodon: [@mrkaran@hachyderm.io](https://hachyderm.io/@mrkaran)
-- Blog: [mrkaran.dev](https://mrkaran.dev)
+### Outside of code
+
+Badminton, road trips, and experiments in the kitchen. I keep a [Spotify playlist](https://open.spotify.com/playlist/5dvbrw93FgUhsZdbnpF3JM) of indie music I like.
+
+### Get in touch
+
+[mrkaran.dev](https://mrkaran.dev) · [@mrkaran_](https://twitter.com/mrkaran_) on Twitter · [@mrkaran@hachyderm.io](https://hachyderm.io/@mrkaran) on Mastodon
